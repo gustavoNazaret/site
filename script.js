@@ -5,9 +5,9 @@ const mensagem = document.getElementById("mensagem");
 // Atualiza o texto do botão conforme o tema atual
 function atualizarTextoBotao() {
   if (document.body.classList.contains("escuro")) {
-    botaoTema.textContent = "☀️ Modo claro";
+    botaoTema.textContent = "Modo claro";
   } else {
-    botaoTema.textContent = "🌙 Modo escuro";
+    botaoTema.textContent = "Modo escuro";
   }
 }
 
@@ -28,5 +28,5 @@ botaoTema.addEventListener("click", function () {
 
 // Botão que mostra uma mensagem
 botaoMensagem.addEventListener("click", function () {
-  mensagem.textContent = "Você clicou no botão! 🎉";
+  mensagem.textContent = "Você clicou no botão";
 });
